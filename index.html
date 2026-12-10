@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeovinno Aurel — Information Systems Student &amp; Vibe Coder</title>
+  <meta name="description" content="Portfolio of Jeovinno Aurel Putra Sugiharto (Vino), Information Systems student at Universitas Multimedia Nusantara. Web development, databases, data analysis and UI/UX.">
+  <meta property="og:title" content="Jeovinno Aurel — Portfolio">
+  <meta property="og:description" content="Information Systems student turning ideas into practical digital solutions.">
+  <meta property="og:image" content="/images/PROFIL.webp">
+  <meta name="theme-color" content="#F2EDE4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#100E0C" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D1712'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='42' fill='%23F2EDE4'%3Ev%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/ID.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Vino, back to top">
+        <span class="nav__mark">v</span>
+        <span class="nav__name">Jeovinno Aurel</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#journey">Journey</a></li>
+        </ul>
+      </nav>
+      <div class="nav__right">
+        <span class="nav__clock mono" aria-label="Local time in Jakarta"><span class="dot"></span><span data-clock>--:--</span> WIB</span>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--ink nav__cta magnetic">Let's talk</a>
+        <button class="icon-btn nav__menu" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul>
+      <li><a href="#work"><span class="mono">01</span>Work</a></li>
+      <li><a href="#about"><span class="mono">02</span>About</a></li>
+      <li><a href="#skills"><span class="mono">03</span>Skills</a></li>
+      <li><a href="#journey"><span class="mono">04</span>Journey</a></li>
+      <li><a href="#contact"><span class="mono">05</span>Contact</a></li>
+    </ul>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow mono line-reveal"><span>Hi, I'm Vino &mdash; Information Systems @ UMN</span></p>
+          <h1 class="hero__title">
+            <span class="line-reveal"><span>Turning ideas</span></span>
+            <span class="line-reveal"><span>into <em class="swap" aria-label="practical">
+              <span class="swap__word is-active">practical</span>
+              <span class="swap__word" aria-hidden="true">data-driven</span>
+              <span class="swap__word" aria-hidden="true">well-designed</span>
+            </em></span></span>
+            <span class="line-reveal"><span>digital things.</span></span>
+          </h1>
+          <p class="hero__lede fade-late">
+            A self-described <strong>vibe coder</strong> who enjoys the whole build: web apps, database design, data analysis and the UI that ties it together.
+          </p>
+          <div class="hero__actions fade-late">
+            <a href="#work" class="btn btn--accent magnetic">
+              See my work
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="lanyard" id="lanyard">
+            <svg class="lanyard__band" aria-hidden="true">
+              <path class="lanyard__strap" id="strap-path" d=""/>
+              <path class="lanyard__stitch" d=""/>
+              <text class="lanyard__text"><textPath href="#strap-path" startOffset="0">VINO &#183; INFORMATION SYSTEMS &#183; UMN &#183; VIBE CODER &#183; VINO &#183; INFORMATION SYSTEMS &#183; UMN &#183; VIBE CODER &#183; VINO &#183; INFORMATION SYSTEMS &#183; UMN &#183;</textPath></text>
+            </svg>
+            <div class="id-card" id="id-card" role="button" tabindex="0" aria-pressed="false" aria-label="ID card for Jeovinno Aurel. Drag to swing it, press Enter or click to flip.">
+              <div class="id-card__clip" aria-hidden="true"><span></span></div>
+              <div class="id-card__inner">
+                <div class="id-card__face id-card__front">
+                  <div class="id-card__top mono"><span>UMN &middot; SI</span><span>2024</span></div>
+                  <div class="id-card__photo"><img src="images/ID.webp" alt="Photo of Jeovinno Aurel" width="843" height="900" draggable="false" fetchpriority="high"></div>
+                  <div class="id-card__info">
+                    <strong>Jeovinno Aurel</strong>
+                    <span class="mono">Vibe Coder &middot; Info Systems</span>
+                  </div>
+                  <div class="id-card__barcode" aria-hidden="true"></div>
+                </div>
+                <div class="id-card__face id-card__back">
+                  <div class="id-card__top mono"><span>Access</span><span>All areas</span></div>
+                  <p class="id-card__hello">Hello, I'm <em>Vino.</em></p>
+                  <ul class="mono">
+                    <li><span>Builds</span>Web apps</li>
+                    <li><span>Models</span>Databases</li>
+                    <li><span>Reads</span>Data</li>
+                    <li><span>Loves</span>Good UI</li>
+                  </ul>
+                  <span class="id-card__foot mono">Click to flip back</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="lanyard__hint mono" aria-hidden="true">Drag, throw or click the card</p>
+          <a class="spotify" id="spotify" href="https://open.spotify.com/user/u52w9rzwlrkty80s625ui3zuk" target="_blank" rel="noopener">
+            <span class="spotify__art"><img id="spotify-art" alt="" width="44" height="44"></span>
+            <span class="spotify__meta">
+              <span class="spotify__status mono"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="spotify-status">Spotify</span></span>
+              <span class="spotify__song" id="spotify-song">Not playing right now</span>
+              <span class="spotify__artist" id="spotify-artist">Check back later</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="container hero__meta mono fade-late">
+        <span>Based in Indonesia</span>
+        <span>Focus — Web · Data · Databases</span>
+        <a href="#about" class="scroll-cue">Scroll <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee">
+        <span>Deep Learning</span><i>&#10022;</i><span>Laravel</span><i>&#10022;</i><span>Oracle Database</span><i>&#10022;</i><span>Python</span><i>&#10022;</i><span>UI/UX</span><i>&#10022;</i><span>MySQL</span><i>&#10022;</i><span>C# WinForms</span><i>&#10022;</i><span>Tableau</span><i>&#10022;</i><span>Tailwind CSS</span><i>&#10022;</i><span>PL/SQL</span><i>&#10022;</i><span>Power BI</span><i>&#10022;</i>
+      </div>
+    </div>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="section__num mono">(01)</span>
+          <h2 class="section__title">Selected <em>work</em></h2>
+          <p class="section__note">Seven academic projects across deep learning, data visualization, web, desktop, data and database administration. Open one for screenshots and details.</p>
+        </header>
+
+        <ol class="work-list" id="work-list">
+          <li data-reveal>
+            <button class="work-row" type="button" data-project="coffee">
+              <span class="work-row__num mono">01</span>
+              <span class="work-row__title">Coffee Origin AI<em> — deep learning classifier</em></span>
+              <span class="work-row__tags mono">TensorFlow · ResNet-50 · Grad-CAM</span>
+              <span class="work-row__thumb"><img src="images/DL1.webp" alt="" loading="lazy" width="624" height="714"></span>
+              <span class="work-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </button>
+          </li>
+          <li data-reveal>
+            <button class="work-row" type="button" data-project="energy">
+              <span class="work-row__num mono">02</span>
+              <span class="work-row__title">Global Energy<em> — Tableau dashboards</em></span>
+              <span class="work-row__tags mono">Tableau · Forecasting · Maps</span>
+              <span class="work-row__thumb"><img src="images/TB1.webp" alt="" loading="lazy" width="1163" height="649"></span>
+              <span class="work-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </button>
+          </li>
+          <li data-reveal>
+            <button class="work-row" type="button" data-project="foodonate">
+              <span class="work-row__num mono">03</span>
+              <span class="work-row__title">FooDonate<em> — food donation platform</em></span>
+              <span class="work-row__tags mono">Laravel · MySQL · Bootstrap</span>
+              <span class="work-row__thumb"><img src="images/fd1.webp" alt="" loading="lazy" width="1800" height="821"></span>
+              <span class="work-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </button>
+          </li>
+          <li data-reveal>
+            <button class="work-row" type="button" data-project="retail">
+              <span class="work-row__num mono">04</span>
+              <span class="work-row__title">Retail Management<em> — C# desktop app</em></span>
+              <span class="work-row__tags mono">C# · WinForms · ADO.NET</span>
+              <span class="work-row__thumb"><img src="images/vsp.webp" alt="" loading="lazy" width="1076" height="667"></span>
+              <span class="work-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </button>
+          </li>
+          <li data-reveal>
+            <button class="work-row" type="button" data-project="ml">
+              <span class="work-row__num mono">05</span>
+              <span class="work-row__title">Data Analysis<em> &amp; machine learning</em></span>
+              <span class="work-row__tags mono">Python · Pandas · Scikit-learn</span>
+              <span class="work-row__thumb"><img src="images/ML1.webp" alt="" loading="lazy" width="1588" height="735"></span>
+              <span class="work-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </button>
+          </li>
+          <li data-reveal>
+            <button class="work-row" type="button" data-project="oracle">
+              <span class="work-row__num mono">06</span>
+              <span class="work-row__title">Oracle Database<em> administration</em></span>
+              <span class="work-row__tags mono">Oracle 19c · PL/SQL · APEX</span>
+              <span class="work-row__thumb work-row__thumb--code"><code>CREATE PLUGGABLE DATABASE</code></span>
+              <span class="work-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </button>
+          </li>
+          <li data-reveal>
+            <button class="work-row" type="button" data-project="vape">
+              <span class="work-row__num mono">07</span>
+              <span class="work-row__title">Vape &amp; Coffee<em> — e-commerce + POS</em></span>
+              <span class="work-row__tags mono">PHP · MySQL · JavaScript</span>
+              <span class="work-row__thumb"><img src="images/RC1.webp" alt="" loading="lazy" width="1800" height="818"></span>
+              <span class="work-row__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </button>
+          </li>
+        </ol>
+      </div>
+      <div class="cursor-preview" id="cursor-preview" aria-hidden="true"><div class="cursor-preview__inner"></div></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--tint" id="about">
+      <div class="container about">
+        <header class="section__head section__head--side" data-reveal>
+          <span class="section__num mono">(02)</span>
+          <h2 class="section__title">About <em>me</em></h2>
+        </header>
+        <figure class="about__photo" data-reveal>
+          <img src="images/PROFIL.webp" alt="Vino in a brown t-shirt and sunglasses against a blue backdrop" width="1280" height="1280" loading="lazy">
+          <figcaption class="mono">Fig. 1 — the vibe coder, off duty</figcaption>
+        </figure>
+        <div class="about__body">
+          <p class="about__big" data-scrub>
+            I'm Jeovinno Aurel Putra Sugiharto, an Information Systems student at Universitas Multimedia Nusantara. I like building things with creativity, curiosity and a strong sense of style — but for me, coding isn't only about syntax. It's about making something meaningful, functional and nice to look at.
+          </p>
+          <div class="about__cols" data-reveal>
+            <p>My main focus is web development, database systems, data analysis and information system development. I enjoy projects that mix logic, design and real-world problem solving, from a web app or a database structure to a desktop app in C# with Visual Studio.</p>
+            <p>Along the way I've worked with PHP, Laravel, MySQL, Oracle Database, C# WinForms, data visualization, machine learning basics, UI/UX design and system documentation, which taught me how technology supports business processes and everyday workflows.</p>
+          </div>
+          <ul class="facts" data-reveal>
+            <li><span class="mono">A</span>Information Systems student</li>
+            <li><span class="mono">B</span>Database enthusiast</li>
+            <li><span class="mono">C</span>Vibe coder</li>
+            <li><span class="mono">D</span>Data analysis explorer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="section__num mono">(03)</span>
+          <h2 class="section__title">The <em>toolkit</em></h2>
+          <p class="section__note">What I reach for when building, querying and explaining things.</p>
+        </header>
+        <div class="skills">
+          <article class="skill-col" data-reveal>
+            <h3><span class="mono">01</span>Web development</h3>
+            <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>Bootstrap</li><li>Tailwind CSS</li><li>Python</li></ul>
+          </article>
+          <article class="skill-col" data-reveal>
+            <h3><span class="mono">02</span>Database</h3>
+            <ul><li>MySQL</li><li>Oracle Database</li><li>SQL &amp; PL/SQL</li><li>Database design</li><li>ERD &amp; data modeling</li><li>Oracle SQL Developer</li><li>Oracle APEX</li></ul>
+          </article>
+          <article class="skill-col" data-reveal>
+            <h3><span class="mono">03</span>Data analysis</h3>
+            <ul><li>Pandas &amp; NumPy</li><li>Scikit-learn</li><li>TensorFlow &amp; Keras</li><li>Jupyter Notebook</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Data visualization</li><li>ML basics</li></ul>
+          </article>
+          <article class="skill-col" data-reveal>
+            <h3><span class="mono">04</span>Tools</h3>
+            <ul><li>VS Code</li><li>XAMPP</li><li>GitHub</li><li>Anaconda</li><li>C# &amp; WinForms</li></ul>
+          </article>
+        </div>
+        <div class="soft" data-reveal>
+          <span class="mono soft__label">Also good at</span>
+          <ul class="chips">
+            <li>Problem solving</li><li>Teamwork</li><li>Communication</li><li>Critical thinking</li><li>Project documentation</li><li>Presentation</li><li>Analytical thinking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section section--tint" id="journey">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="section__num mono">(04)</span>
+          <h2 class="section__title">The <em>journey</em> so far</h2>
+        </header>
+
+        <article class="edu" data-reveal>
+          <div class="edu__media">
+            <img src="images/UMNIMAGES.webp" alt="Universitas Multimedia Nusantara campus building" loading="lazy" width="1200" height="675">
+          </div>
+          <div class="edu__body">
+            <span class="tag mono">Education · 2024 — present</span>
+            <h3>Bachelor of Information Systems</h3>
+            <p class="edu__school">Universitas Multimedia Nusantara</p>
+            <p>Blending business requirements with technical skills, with a focus on building reliable, data-driven digital solutions.</p>
+            <dl class="edu__focus">
+              <div><dt>Database engineering</dt><dd>Relational design, ERD modeling, Oracle Database, PL/SQL and MySQL.</dd></div>
+              <div><dt>Web development</dt><dd>Responsive web apps with PHP, Laravel, JavaScript and Tailwind CSS.</dd></div>
+              <div><dt>Data analytics</dt><dd>Python (Pandas, NumPy), with Tableau and Power BI for visualization.</dd></div>
+              <div><dt>System analysis &amp; design</dt><dd>Turning business needs into system blueprints and workflows.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <h3 class="sub-title" data-reveal><span class="mono">Organizations</span></h3>
+        <div class="orgs">
+          <article class="org" data-reveal>
+            <div class="org__head">
+              <img src="images/LOGO_MRMS.webp" alt="" class="org__logo" width="320" height="320" loading="lazy">
+              <div>
+                <h4>MISTER MISS UMN 2026</h4>
+                <p class="mono">Equipment Coordinator</p>
+              </div>
+            </div>
+            <p>Led equipment needs for the event: preparing supplies, managing logistics and making sure everything was ready before and during the show.</p>
+            <ul class="ticks">
+              <li>Coordinated event equipment</li>
+              <li>Prepared and managed supplies</li>
+              <li>Supported event logistics</li>
+              <li>Kept the team in sync</li>
+            </ul>
+            <div class="org__photos" data-gallery="mrms">
+              <button type="button" data-src="images/MRMS.webp" aria-label="Open photo 1 of 5"><img src="images/MRMS.webp" alt="MISTER MISS UMN 2026 stage" loading="lazy" width="1800" height="1200"></button>
+              <button type="button" data-src="images/MRMS2.webp" aria-label="Open photo 2 of 5"><img src="images/MRMS2.webp" alt="MISTER MISS UMN 2026 team photo" loading="lazy" width="853" height="1280"></button>
+              <button type="button" data-src="images/MRMS3.webp" aria-label="Open photo 3 of 5"><img src="images/MRMS3.webp" alt="MISTER MISS UMN 2026 documentation" loading="lazy" width="853" height="1280"></button>
+              <button type="button" data-src="images/MRMS4.webp" aria-label="Open photo 4 of 5"><img src="images/MRMS4.webp" alt="MISTER MISS UMN 2026 event" loading="lazy" width="1800" height="1200"></button>
+              <button type="button" data-src="images/MRMS5.webp" aria-label="Open photo 5 of 5"><img src="images/MRMS5.webp" alt="MISTER MISS UMN 2026 crew" loading="lazy" width="1800" height="1200"></button>
+            </div>
+          </article>
+
+          <article class="org" data-reveal>
+            <div class="org__head">
+              <img src="images/LOGODISCO.webp" alt="" class="org__logo" width="320" height="320" loading="lazy">
+              <div>
+                <h4>DISCO UMN</h4>
+                <p class="mono">Equipment Division</p>
+              </div>
+            </div>
+            <p>Supported the preparation and management of equipment for the organization's activities and events, working closely with the logistics team.</p>
+            <ul class="ticks">
+              <li>Prepared event equipment</li>
+              <li>Helped manage supplies</li>
+              <li>Assisted the logistics team</li>
+              <li>Kept equipment available on event day</li>
+            </ul>
+            <div class="org__photos" data-gallery="disco">
+              <button type="button" data-src="images/DISCO1.webp" aria-label="Open photo"><img src="images/DISCO1.webp" alt="DISCO UMN documentation" loading="lazy" width="1477" height="1108"></button>
+            </div>
+          </article>
+        </div>
+
+        <div class="hobbies" data-reveal>
+          <span class="mono soft__label">Off the clock</span>
+          <p class="hobbies__line">
+            You'll find me
+            <span class="pill">exploring tech</span>,
+            <span class="pill">gaming</span>,
+            <span class="pill">talking cars</span>,
+            <span class="pill">playing music</span>,
+            <span class="pill">designing</span>
+            and <span class="pill">learning new tools</span>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <span class="section__num mono" data-reveal>(05)</span>
+        <h2 class="contact__title" data-reveal>Let's make something <em>together.</em></h2>
+        <p class="contact__note" data-reveal>Open for collaborations, project ideas, or just a hello.</p>
+        <div class="contact__actions" data-reveal>
+          <button type="button" class="btn btn--accent btn--lg magnetic" id="copy-email" data-email="alvinno1101@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+            <span data-label>alvinno1101@gmail.com</span>
+          </button>
+          <a class="btn btn--ghost btn--lg magnetic" href="https://wa.me/6281383368132" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn--ghost btn--lg magnetic" href="https://instagram.com/jeovinnoo" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <p class="contact__hint mono" aria-live="polite" id="copy-hint">Click the email to copy it</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row mono">
+      <span>&copy; 2026 Jeovinno Aurel Putra Sugiharto</span>
+      <span>Jakarta time <span data-clock>--:--</span></span>
+      <a href="#top" class="footer__top">Back to top &uarr;</a>
+    </div>
+    <div class="wordmark" id="wordmark" aria-hidden="true">
+      <span>V</span><span>i</span><span>n</span><span>o</span><span class="wordmark__dot">.</span>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT DRAWER ============ -->
+  <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer__backdrop" data-close></div>
+    <div class="drawer__panel" tabindex="-1">
+      <div class="drawer__bar">
+        <span class="mono" id="drawer-num">01 / 07</span>
+        <button class="icon-btn" type="button" data-close aria-label="Close project">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="drawer__scroll" data-lenis-prevent>
+        <div class="gallery" id="drawer-gallery"></div>
+        <div class="drawer__content">
+          <h3 id="drawer-title"></h3>
+          <ul class="chips chips--sm" id="drawer-tech"></ul>
+          <p id="drawer-desc"></p>
+          <dl class="stats" id="drawer-stats"></dl>
+          <div class="drawer__links" id="drawer-links"></div>
+          <h4 class="mono">Key features</h4>
+          <ul class="ticks" id="drawer-features"></ul>
+          <div class="drawer__nav">
+            <button type="button" class="btn btn--ghost" id="drawer-prev">&larr; Previous</button>
+            <button type="button" class="btn btn--ghost" id="drawer-next">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="icon-btn lightbox__close" type="button" aria-label="Close image">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="icon-btn lightbox__prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <img alt="">
+    <button class="icon-btn lightbox__next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    <span class="lightbox__count mono"></span>
+  </div>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

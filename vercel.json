@@ -1,0 +1,18 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/about(.html)?", "destination": "/#about", "permanent": true },
+    { "source": "/skills(.html)?", "destination": "/#skills", "permanent": true },
+    { "source": "/projects(.html)?", "destination": "/#work", "permanent": true },
+    { "source": "/education(.html)?", "destination": "/#journey", "permanent": true },
+    { "source": "/organization(.html)?", "destination": "/#journey", "permanent": true },
+    { "source": "/hobbies(.html)?", "destination": "/#journey", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/images/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}
