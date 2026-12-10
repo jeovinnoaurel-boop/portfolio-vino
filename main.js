@@ -405,33 +405,6 @@
     footer.addEventListener('pointerleave', () => letters.forEach((l) => { l.style.setProperty('--lift', 0); l.classList.remove('is-near'); }));
   }
 
-  /* ---------------- spotify (Lanyard API) ---------------- */
-  const sp = $('#spotify');
-  if (sp) {
-    const DISCORD_ID = '847087005971644468';
-    const set = (sel, v) => { $(sel).textContent = v; };
-    async function poll() {
-      if (document.hidden) return;
-      try {
-        const res = await fetch(`https://api.lanyard.rest/v1/users/${DISCORD_ID}`);
-        const { data } = await res.json();
-        if (data && data.spotify) {
-          sp.classList.add('is-live');
-          $('#spotify-art').src = data.spotify.album_art_url;
-          set('#spotify-status', 'Listening now');
-          set('#spotify-song', data.spotify.song);
-          set('#spotify-artist', data.spotify.artist);
-        } else {
-          sp.classList.remove('is-live');
-          set('#spotify-status', 'Spotify');
-          set('#spotify-song', 'Not playing right now');
-          set('#spotify-artist', 'Check back later');
-        }
-      } catch (err) { /* offline: keep last state */ }
-    }
-    poll(); setInterval(poll, 15000);
-  }
-
   /* =========================================================
      Lanyard — verlet rope + two-point rigid card.
      Drag to swing, flick to throw, click / Enter to flip.
@@ -461,8 +434,8 @@
       W = r.width; H = r.height;
       cw = card.offsetWidth; ch = card.offsetHeight;
       anchor = { x: W * (W < 520 ? 0.5 : 0.4), y: -10 };
-      // keep the hanging card clear of the hint + Spotify card below it
-      const below = [$('.lanyard__hint'), $('#spotify')].filter((el) => el && el.offsetParent);
+      // keep the hanging card clear of the hint below it
+      const below = [$('.lanyard__hint')].filter((el) => el && el.offsetParent);
       const floor = below.length ? Math.min(...below.map((el) => el.getBoundingClientRect().top)) - r.top : H;
       const room = floor - anchor.y - ch - 40;
       const ropeLen = clamp(Math.min(H * 0.36, room), 70, 320);
