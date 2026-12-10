@@ -186,7 +186,6 @@
   }
 
   /* ---------------- projects ---------------- */
-  const ORACLE_CODE = `<div class="code-thumb"><i>-- Oracle 19c · multitenant setup</i><br><b>CREATE PLUGGABLE DATABASE</b> pdb_sales<br>&nbsp;&nbsp;ADMIN USER pdb_admin IDENTIFIED BY ****;<br><b>ALTER PLUGGABLE DATABASE</b> pdb_sales OPEN;<br><br><b>CREATE TABLESPACE</b> ts_app<br>&nbsp;&nbsp;DATAFILE 'ts_app01.dbf' SIZE 200M<br>&nbsp;&nbsp;AUTOEXTEND ON;<br><br><b>GRANT</b> CREATE SESSION, CREATE TABLE <b>TO</b> app_user;<br><i>-- expdp app_user DIRECTORY=bkp DUMPFILE=app.dmp</i></div>`;
   const projects = [
     {
       id: 'coffee', title: 'Coffee Origin AI — Arabica Bean Classifier',
@@ -215,24 +214,10 @@
     },
     {
       id: 'retail', title: 'Retail Management System — C# WinForms',
-      tech: ['C#', 'Visual Studio', 'WinForms', 'SQL Database', 'ADO.NET', 'LINQ to SQL', 'Crystal Report'],
+      tech: ['C#', 'Visual Studio', 'WinForms', 'SQL', 'ADO.NET', 'LINQ to SQL', 'Crystal Report'],
       desc: 'A desktop retail management system built in C# with Windows Forms. It covers products, transactions, stock reports, sales history, user roles and data management.',
       features: ['Cashier and owner roles', 'Product CRUD and category management', 'Transaction recording and stock management', 'Sales history, stock report and export to Excel'],
       images: ['vsp', 'vsp2', 'vsp3'],
-    },
-    {
-      id: 'ml', title: 'Data Analysis & Machine Learning',
-      tech: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Jupyter', 'Tableau', 'Excel'],
-      desc: 'A data analysis project covering preprocessing, exploratory analysis, model training, evaluation and visualization, focused on understanding dataset patterns and comparing model performance.',
-      features: ['Data cleaning and exploratory data analysis', 'Regression, classification, clustering and forecasting', 'Model comparison with evaluation metrics', 'Data visualization and analytical report'],
-      images: ['ML1', 'ML2'],
-    },
-    {
-      id: 'oracle', title: 'Oracle Database Administration',
-      tech: ['Oracle SQL', 'PL/SQL', 'Oracle Database 19c', 'Oracle APEX', 'SQL*Plus', 'Toad for Oracle'],
-      desc: 'Configuring, managing and securing an Oracle Database: user and privilege management, tablespace allocation, backup and recovery, and performance tuning with Oracle tooling.',
-      features: ['CDB and PDB configuration', 'Oracle listener setup and user management', 'Tablespace monitoring, backup and export', 'Oracle APEX application setup'],
-      images: [], code: ORACLE_CODE,
     },
     {
       id: 'vape', title: 'Vape & Coffee E-Commerce + POS',
@@ -476,7 +461,11 @@
       W = r.width; H = r.height;
       cw = card.offsetWidth; ch = card.offsetHeight;
       anchor = { x: W * (W < 520 ? 0.5 : 0.4), y: -10 };
-      const ropeLen = clamp(H * 0.36, 150, 320);
+      // keep the hanging card clear of the hint + Spotify card below it
+      const below = [$('.lanyard__hint'), $('#spotify')].filter((el) => el && el.offsetParent);
+      const floor = below.length ? Math.min(...below.map((el) => el.getBoundingClientRect().top)) - r.top : H;
+      const room = floor - anchor.y - ch - 40;
+      const ropeLen = clamp(Math.min(H * 0.36, room), 70, 320);
       segLen = ropeLen / SEG;
       if (!reset && pts.length) return;
       pts = [];
