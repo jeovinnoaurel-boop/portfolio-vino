@@ -407,7 +407,7 @@ em { font-style: italic; }
 
 .sub-title { margin: clamp(80px, 10vw, 140px) 0 28px; color: var(--muted); }
 .orgs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.org { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: clamp(22px, 3vw, 36px); display: flex; flex-direction: column; gap: 18px; transition: transform .6s var(--ease-out), box-shadow .6s var(--ease-out); }
+.org { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: clamp(22px, 3vw, 36px); display: flex; flex-direction: column; gap: 18px; transition: transform .6s var(--ease-out), box-shadow .6s var(--ease-out); }
 .org:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .org__head { display: flex; align-items: center; gap: 16px; }
 .org__logo { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
@@ -449,8 +449,8 @@ em { font-style: italic; }
 .footer__top:hover { color: var(--accent); }
 .wordmark {
   display: flex; justify-content: center; font-family: var(--f-display); font-weight: 380; font-variation-settings: "opsz" 144;
-  font-size: clamp(8rem, 33vw, 30rem); line-height: .78; letter-spacing: -.06em; padding-bottom: .04em; user-select: none;
-  margin-bottom: -.12em;
+  font-size: clamp(5.5rem, 22vw, 20rem); line-height: .9; letter-spacing: -.06em; user-select: none;
+  padding: .02em 0 .12em; margin: 0;
 }
 .wordmark span { display: inline-block; transform: translateY(calc(var(--lift, 0) * -1px)); transition: transform .5s var(--ease-out), color .4s, font-style .4s; will-change: transform; }
 .wordmark span.is-near { font-style: italic; color: var(--accent); }
@@ -547,7 +547,7 @@ em { font-style: italic; }
   .facts li:nth-child(odd) { padding-right: 0; }
   .edu { grid-template-columns: 1fr; }
   .edu__media { position: relative; top: 0; }
-  .orgs { grid-template-columns: 1fr; }
+  .orgs { grid-template-columns: minmax(0, 1fr); }
   .drawer__panel { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: calc(100% - 56px); transform: translateY(105%); }
   .lightbox__prev, .lightbox__next { top: auto; bottom: 12px; transform: none; }
 }
