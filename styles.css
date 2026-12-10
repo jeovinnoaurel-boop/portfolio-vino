@@ -295,6 +295,11 @@ em { font-style: italic; }
 .lanyard__hint { position: relative; z-index: 2; color: var(--muted); margin-bottom: 14px; align-self: center; opacity: 0; transition: opacity 1s var(--ease-out) 1.6s; }
 .is-loaded .lanyard__hint { opacity: 1; }
 
+.hero__meta { display: flex; justify-content: space-between; gap: 16px; padding-block: 20px 28px; border-top: 1px solid var(--line); color: var(--muted); position: relative; z-index: 2; }
+.scroll-cue { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); }
+.scroll-cue svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; animation: nudge 2s var(--ease-in-out) infinite; }
+@keyframes nudge { 50% { transform: translateY(4px); } }
+
 /* ---------- marquee ---------- */
 .marquee { overflow: hidden; padding-block: 26px; border-block: 1px solid var(--line); background: var(--ink); color: var(--bg); }
 .marquee__track { display: flex; align-items: center; gap: 36px; width: max-content; will-change: transform; }
